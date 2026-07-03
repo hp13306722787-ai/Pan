@@ -1,0 +1,241 @@
+{
+  "_guide": {
+    "_comment": "这是网站的总配置文件。标准 JSON 不支持 // 注释，因此所有说明都写在 _comment 或 _help 字段中；这些字段不会显示在网页上。",
+    "editing": "只修改双引号内的文字或路径，保留逗号、双引号和括号。修改后刷新网页即可看到结果。",
+    "images": "图片先放进 assets 文件夹，再把 path 改成 assets/文件名.png。alt 是图片无法显示时和读屏软件使用的英文描述。",
+    "projects": "新增项目时，复制 projects.items 中一个完整对象并修改内容。index 必须按 0、1、2、3 递增；images 至少保留 1 张。",
+    "colors": "颜色使用 #RRGGBB 格式。每个 value 是实际颜色，旁边的 _comment 说明它控制的区域。",
+    "important": "不要删除以下划线开头的说明字段；网页会自动忽略它们。"
+  },
+  "site": {
+    "_comment": "浏览器标签、搜索摘要和全站辅助文字。",
+    "language": "en",
+    "title": "Pan Hu | Digital Marketing & Website Designer",
+    "description": "Pan Hu is a Digital Marketing and Website Designer helping brands build stronger websites, sharper SEO/GEO visibility, and data-informed content systems.",
+    "skipLink": "Skip to content",
+    "loadingText": "Loading portfolio...",
+    "errorText": "The portfolio content could not be loaded. Please open the site through its local preview server."
+  },
+  "theme": {
+    "_comment": "全站颜色。修改 value 后刷新页面；透明度、阴影和渐变会根据这些基础颜色自动组合。",
+    "colors": {
+      "bg": { "value": "#0c0c0c", "_comment": "全站主要深色背景" },
+      "bg-2": { "value": "#070707", "_comment": "更深的背景层" },
+      "bg-gradient-end": { "value": "#08080a", "_comment": "Hero 渐变末端" },
+      "deep-black": { "value": "#020308", "_comment": "最深的黑色细节" },
+      "ink": { "value": "#05060a", "_comment": "浅色区域中的深色文字" },
+      "ink-soft": { "value": "#111214", "_comment": "图片标签文字" },
+      "black": { "value": "#000000", "_comment": "阴影和遮罩使用的纯黑" },
+      "panel-base": { "value": "#111111", "_comment": "半透明卡片基础色" },
+      "panel-strong-base": { "value": "#0b0b0b", "_comment": "较深卡片基础色" },
+      "header-surface": { "value": "#1a1a1a", "_comment": "顶部导航背景" },
+      "surface-mid": { "value": "#141414", "_comment": "导航展开层与悬停层" },
+      "text": { "value": "#d7e2ea", "_comment": "深色背景上的主要文字" },
+      "soft-white": { "value": "#eef7ff", "_comment": "进度条与低强调白色" },
+      "copy-muted": { "value": "#aeb9c4", "_comment": "项目说明文字" },
+      "white": { "value": "#ffffff", "_comment": "纯白按钮和高亮" },
+      "cyan": { "value": "#8cc8ff", "_comment": "蓝色强调色" },
+      "magenta": { "value": "#ff9ffc", "_comment": "粉色主强调色" },
+      "lime": { "value": "#c084fc", "_comment": "紫色辅助强调色" },
+      "amber": { "value": "#d8b4fe", "_comment": "浅紫高亮" },
+      "blue": { "value": "#5227ff", "_comment": "深紫蓝强调色" },
+      "accent-purple": { "value": "#a855f7", "_comment": "按钮、标签和光效的紫色" },
+      "danger": { "value": "#ff5d6c", "_comment": "错误或警示色" },
+      "tag-text": { "value": "#e9d5ff", "_comment": "项目标签文字" },
+      "service-surface": { "value": "#f8f8f6", "_comment": "Services 浅色背景" },
+      "image-surface": { "value": "#f8f8f5", "_comment": "项目图片轮播背景" },
+      "title-dark": { "value": "#646973", "_comment": "Hero 标题渐变深色" },
+      "title-light": { "value": "#bbccd7", "_comment": "Hero 标题渐变浅色" },
+      "heading-top": { "value": "#88919a", "_comment": "Projects/About 标题渐变上端" },
+      "heading-bottom": { "value": "#c0ccd5", "_comment": "Projects/About 标题渐变下端" },
+      "gradient-lavender": { "value": "#b497cf", "_comment": "进度与装饰渐变尾端" }
+    }
+  },
+  "navigation": {
+    "_comment": "顶部导航。label 是显示文字，target 必须对应页面区块 id。",
+    "brandAriaLabel": "Pan Hu home",
+    "menuOpenLabel": "Open navigation menu",
+    "menuCloseLabel": "Close navigation menu",
+    "primaryLabel": "Primary navigation",
+    "links": [
+      { "label": "Home", "target": "hero" },
+      { "label": "About", "target": "about" },
+      { "label": "Services", "target": "services" },
+      { "label": "Projects", "target": "projects" },
+      { "label": "Contact", "target": "contact" }
+    ],
+    "cta": { "label": "Start a project", "target": "contact" }
+  },
+  "hero": {
+    "_comment": "首页首屏。portrait.path 是人物图路径，actions 是两个操作按钮。",
+    "sectionLabel": "Home",
+    "title": "Hi, I'm Pan",
+    "typewriter": {
+      "_comment": "标题打字机动效。speed 是每个字符的毫秒数，startDelay 是页面加载后等待多久开始。",
+      "enabled": true,
+      "speed": 105,
+      "startDelay": 280
+    },
+    "role": "Digital Marketing & Website Designer",
+    "mobileRoleLines": {
+      "_comment": "仅移动端显示，每个数组项目单独占一行。桌面端继续使用上面的 role。",
+      "lines": ["Digital Marketing", "Website Designer"]
+    },
+    "portrait": {
+      "path": "assets/hero-pan-avatar-v2-transparent.png",
+      "alt": "Illustrated portrait of Pan Hu",
+      "ariaLabel": "Pan portfolio portrait"
+    },
+    "actions": [
+      { "label": "Book a website review", "target": "contact", "style": "primary" },
+      { "label": "View selected work", "target": "projects", "style": "secondary" }
+    ]
+  },
+  "services": {
+    "_comment": "服务栏目。number 控制左侧大编号，title 和 description 分别是服务名称与说明。",
+    "sectionLabel": "Services",
+    "title": "Services",
+    "items": [
+      {
+        "number": "01",
+        "title": "Project Management",
+        "description": "From requirement analysis and solution planning to development, launch, and ongoing support, ensuring every project is delivered efficiently and smoothly."
+      },
+      {
+        "number": "02",
+        "title": "Brand Website Design",
+        "description": "Designing modern, responsive websites that combine strong branding, user experience, and business objectives."
+      },
+      {
+        "number": "03",
+        "title": "SEO & GEO Optimisation",
+        "description": "Improving your visibility across Google and AI-powered search platforms to help more potential customers discover your business."
+      }
+    ]
+  },
+  "workPreview": {
+    "_comment": "项目区上方的横向预览。projectIndex 对应 projects.items 的 index。",
+    "ariaLabel": "Selected work preview",
+    "label": "Selected work",
+    "category": "Brand / Website / Growth",
+    "items": [
+      { "projectIndex": 0, "image": "assets/ertha-01-home-page.webp", "alt": "Responsive Ertha Home Shopify website", "title": "Shopify E-commerce Project" },
+      { "projectIndex": 1, "image": "assets/meipiqi-01-brand-identity.webp", "alt": "Mei Pi Qi bayberry brand identity", "title": "Mei Pi Qi Branding Project" },
+      { "projectIndex": 1, "image": "assets/meipiqi-03-popup-campaign.webp", "alt": "Mei Pi Qi offline pop-up campaign", "title": "Pop-up and campaign system" }
+    ]
+  },
+  "projects": {
+    "_comment": "项目轮播。visualType 可用 carousel（图片左右切换）或 grid（三图拼版）。",
+    "sectionLabel": "Projects",
+    "title": "Projects",
+    "subtitle": "Selected cases across website design, brand strategy and content growth",
+    "labels": {
+      "previousProject": "Previous project",
+      "nextProject": "Next project",
+      "projectSelector": "Project selector",
+      "carouselNavigation": "Project carousel navigation",
+      "previousImage": "Previous image",
+      "nextImage": "Next image",
+      "imageSelector": "Project image selector"
+    },
+    "items": [
+      {
+        "index": 1,
+        "order": 2,
+        "tabLabel": "Mei Pi Qi",
+        "eyebrow": "Project 02",
+        "title": "Mei Pi Qi Branding Project",
+        "navSubtitle": "Digital Marketing / Brand Strategy / Visual Identity",
+        "tags": ["Digital Marketing", "Brand Strategy", "Pop-up Campaign", "Visual Identity"],
+        "description": "Conducted market research and consumer analysis to develop the brand positioning, visual identity, and digital marketing strategy for a bayberry brand, creating an integrated online and offline brand communication system.",
+        "roleTitle": "Key Contributions",
+        "responsibilities": [
+          {
+            "title": "Strategy",
+            "description": "Developed brand positioning, merchandise strategy, and pop-up campaign concepts."
+          },
+          {
+            "title": "Creative Direction",
+            "description": "Traditional Chinese Opera × Modern Design, creating a youthful brand identity."
+          },
+          {
+            "title": "Brand Experience",
+            "description": "Built a cohesive brand experience through IP, VIS, and merchandise."
+          },
+          {
+            "title": "Integrated Marketing",
+            "description": "Integrated online and offline marketing, driving an estimated 15–20% conversion uplift."
+          }
+        ],
+        "metrics": [],
+        "visualType": "carousel",
+        "images": [
+          { "path": "assets/meipiqi-01-brand-identity.webp", "alt": "Mei Pi Qi bayberry brand logo and identity", "caption": "Brand Identity" },
+          { "path": "assets/meipiqi-02-creative-direction.webp", "alt": "Traditional Chinese Opera inspired Mei Pi Qi visual identity", "caption": "Creative Direction" },
+          { "path": "assets/meipiqi-03-popup-campaign.webp", "alt": "Mei Pi Qi red and white offline pop-up campaign space", "caption": "Pop-up Campaign" },
+          { "path": "assets/meipiqi-04-merchandise.webp", "alt": "Mei Pi Qi branded merchandise collection", "caption": "Merchandise System" }
+        ]
+      },
+      {
+        "index": 0,
+        "order": 1,
+        "tabLabel": "Ertha Home",
+        "eyebrow": "Project 01",
+        "title": "Shopify E-commerce Project",
+        "navSubtitle": "UI Design / E-commerce / SEO & GEO",
+        "tags": ["UI Design", "E-commerce Development", "SEO/GEO", "Web Analytics"],
+        "description": "Designed and developed a responsive e-commerce website for a ceramic homeware brand, focusing on clean navigation, premium product presentation, mobile-friendly layouts, and SEO-ready content structure.",
+        "roleTitle": "Key Contributions",
+        "responsibilities": [
+          {
+            "title": "Website Development",
+            "description": "Customized a clean and responsive e-commerce website layout across desktop and mobile."
+          },
+          {
+            "title": "SEO & GEO",
+            "description": "Optimized page content, product descriptions, and website structure to improve search visibility and AI-driven discoverability."
+          },
+          {
+            "title": "Analytics & Optimization",
+            "description": "Set up GA4 and Google Search Console to monitor website performance and support data-informed improvements."
+          }
+        ],
+        "metrics": [],
+        "visualType": "carousel",
+        "images": [
+          { "path": "assets/ertha-01-home-page.webp", "alt": "Ertha Home responsive Shopify home page", "caption": "Home Page" },
+          { "path": "assets/ertha-02-landing-faq.webp", "alt": "Ertha Home product landing and FAQ pages", "caption": "Landing & FAQ Page" },
+          { "path": "assets/ertha-03-blog-page.webp", "alt": "Ertha Home responsive material care blog page", "caption": "Blog Page" },
+          { "path": "assets/ertha-04-contact-page.webp", "alt": "Ertha Home responsive contact page", "caption": "Contact Page" }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "_comment": "About 栏目的简介与能力列表。paragraphs 中每一项会显示为一个段落。",
+    "sectionLabel": "About",
+    "title": "About Me",
+    "paragraphs": [
+      "Master of Management student at the University of Melbourne.",
+      "Focused on digital marketing, brand strategy, and website design.",
+      "Experienced in SEO, GEO optimisation, and responsive web design.",
+      "Helping businesses build a stronger online presence."
+    ],
+    "capabilities": [],
+    "cta": {
+      "_comment": "AboutSection 底部按钮，target 对应要跳转到的区块 id。",
+      "label": "Contact",
+      "target": "contact"
+    }
+  },
+  "contact": {
+    "_comment": "页脚联系方式。href 是点击后的实际链接；电话要保留 tel:，邮箱要保留 mailto:。",
+    "sectionLabel": "Contact",
+    "eyebrow": "Contact",
+    "title": "Want a website with stronger style, clearer data logic, and a better path to enquiry?",
+    "links": [
+      { "label": "hp13306722787@gmail.com", "href": "mailto:hp13306722787@gmail.com", "style": "primary", "icon": "mail" },
+      { "label": "+61 435 440 179", "href": "tel:+61435440179", "style": "secondary", "icon": "phone" }
+    ]
+  }
+}
